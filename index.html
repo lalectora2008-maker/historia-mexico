@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Historia de México y Neoliberalismo</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+body{
+    background: #fdf8f2;
+    color: #4a2c2a;
+    line-height:1.7;
+}
+
+/* Encabezado principal */
+header{
+    background: linear-gradient(135deg, #8B2323 0%, #A04000 100%);
+    color: #fff8e7;
+    text-align:center;
+    padding:40px 20px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+header h1{
+    font-size:2.2em;
+    margin-bottom:8px;
+}
+
+/* Navegación horizontal */
+nav{
+    background: #4a2c2a;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index:100;
+    box-shadow:0 3px 8px rgba(0,0,0,0.2);
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+nav a{
+    color: #ffebc4;
+    text-decoration:none;
+    padding:10px 18px;
+    font-weight:600;
+    border-radius:6px;
+    transition:all 0.3s ease;
+}
+
+nav a:hover{
+    color: #ffd766;
+    background:rgba(255, 215, 102, 0.15);
+    transform:translateY(-2px);
+}
+
+/* Contenedor principal */
+.contenedor-principal{
+    width:95%;
+    max-width:1200px;
+    margin:25px auto;
+}
+
+/* Encabezados horizontales de sección */
+.titulo-seccion{
+    background: linear-gradient(90deg, #8B2323 0%, #A04000 100%);
+    color: white;
+    padding:12px 20px;
+    border-radius:8px;
+    font-size:1.5em;
+    margin:30px 0 20px 0;
+    box-shadow:0 2px 6px rgba(139, 35, 35, 0.2);
+    text-align:left;
+}
+
+/* Cuerpo de sección */
+.contenido-seccion{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+    border-left:4px solid #d27d5d;
+}
+
+h3{
+    color: #A04000;
+    margin:20px 0 10px 0;
+    font-size:1.25em;
+    padding-bottom:5px;
+    border-bottom:1px dashed #f0d9c6;
+}
+
+p{
+    margin-bottom:15px;
+    text-align:justify;
+}
+
+img{
+    width:100%;
+    max-width:700px;
+    display:block;
+    margin:18px auto;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(74, 44, 42, 0.18);
+    border:3px solid #f0d9c6;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:18px;
+    margin-top:20px;
+}
+
+.galeria img{
+    height:200px;
+    object-fit:cover;
+    margin:0;
+    transition:transform 0.3s ease;
+}
+
+.galeria img:hover{
+    transform:scale(1.03);
+    border-color:#d27d5d;
+}
+
+ul, ol{
+    margin-left:25px;
+    margin-bottom:15px;
+}
+
+li{
+    margin:8px 0;
+    text-align:justify;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:18px;
+    box-shadow:0 2px 8px rgba(139, 35, 35, 0.08);
+    border-radius:8px;
+    overflow:hidden;
+}
+
+table, th, td{
+    border:1px solid #e8c9b0;
+}
+
+th{
+    background:#8B2323;
+    color:white;
+    padding:12px;
+    font-weight:bold;
+}
+
+td{
+    padding:12px;
+    text-align:justify;
+    background:#fffdfb;
+}
+
+tr:nth-child(even) td{
+    background:#fef7f1;
+}
+
+button{
+    background:#A04000;
+    color:white;
+    border:none;
+    padding:11px 22px;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:bold;
+    font-size:1em;
+    transition:background 0.3s ease;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#8B2323;
+}
+
+#dato{
+    margin-top:15px;
+    font-weight:600;
+    color:#8B2323;
+    font-size:1.05em;
+    padding:12px;
+    background:#fef0e6;
+    border-radius:6px;
+    border-left:4px solid #A04000;
+}
+
+footer{
+    background: linear-gradient(135deg, #4a2c2a 0%, #8B2323 100%);
+    color:#fff8e7;
+    text-align:center;
+    padding:25px 20px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Historia de México y el Neoliberalismo</h1>
+    <p>Proyecto Escolar Completo: Pasado, Economía y Actualidad</p>
+</header>
+
+<nav>
+    <a href="#historia">📜 Historia</a>
+    <a href="#linea">⏳ Línea del Tiempo</a>
+    <a href="#neoliberalismo">📈 Neoliberalismo</a>
+    <a href="#impacto">⚖️ Impacto</a>
+    <a href="#datos">💡 Datos Clave</a>
+    <a href="#galeria">🖼️ Galería</a>
+</nav>
+
+<div class="contenedor-principal">
+
+    <!-- Sección 1 -->
+    <h2 class="titulo-seccion" id="historia">Resumen Histórico de México</h2>
+    <div class="contenido-seccion">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Bandera_de_Mexico.png" alt="Bandera de México">
+
+        <h3>Época Prehispánica</h3>
+        <p>
+            México es cuna de grandes civilizaciones que se desarrollaron durante miles de años. Destacan los <strong>olmecas</strong> (1200 a.C. - 400 a.C.), considerados la "cultura madre"; los <strong>teotihuacanos</strong>, constructores de la gran ciudad de Teotihuacán; los <strong>mayas</strong>, expertos en matemáticas y astronomía; los <strong>zapotecas</strong> y <strong>mixtecas</strong> en Oaxaca; y finalmente los <strong>mexicas o aztecas</strong>, que fundaron México-Tenochtitlán en 1325 d.C.
+        </p>
+
+        <h3>Época Colonial</h3>
+        <p>
+            En 1519 arribaron los españoles liderados por Hernán Cortés. Tras un largo conflicto, en <strong>1521</strong> cayó México-Tenochtitlán, dando inicio al <strong>Virreinato de la Nueva España</strong>, que duró casi 300 años. Durante este periodo se mezclaron culturas, se construyeron grandes ciudades y se estableció un sistema económico basado en la minería y la agricultura.
+        </p>
+
+        <h3>Independencia y Siglo XIX</h3>
+        <p>
+            El <strong>16 de septiembre de 1810</strong>, el cura Miguel Hidalgo dio el "Grito de Dolores", iniciando la lucha por la independencia, consumada en <strong>1821</strong>. Durante el siglo XIX el país enfrentó inestabilidad política, la pérdida de gran parte de su territorio frente a Estados Unidos y la intervención francesa, hasta la restauración de la República en 1867.
+        </p>
+
+        <h3>Siglo XX y Actualidad</h3>
+        <p>
+            En <strong>1910</strong> estalló la Revolución Mexicana, un movimiento social y armado que buscaba justicia agraria y política. De ella surgió la <strong>Constitución Política de 1917</strong>, una de las más avanzadas de su época. A partir de la década de 1940 hasta los años 70, México vivió un crecimiento económico acelerado conocido como el "Milagro Mexicano", hasta la llegada de nuevas reformas económicas en los años 80.
+        </p>
+    </div>
+
+    <!-- Sección 2 -->
+    <h2 class="titulo-seccion" id="linea">Línea del Tiempo: Hechos Clave</h2>
+    <div class="contenido-seccion">
+        <ol>
+            <li><strong>1200 a.C. - 200 d.C.:</strong> Auge de la cultura Olmeca.</li>
+            <li><strong>1325:</strong> Fundación de México-Tenochtitlán por los mexicas.</li>
+            <li><strong>1521:</strong> Caída de Tenochtitlán e inicio del Virreinato.</li>
+            <li><strong>16 de sep. 1810:</strong> Inicio de la Guerra de Independencia.</li>
+            <li><strong>27 de sep. 1821:</strong> Consumación de la Independencia de México.</li>
+            <li><strong>1846-1848:</strong> Guerra con Estados Unidos y pérdida de territorios.</li>
+            <li><strong>1910:</strong> Estallido de la Revolución Mexicana.</li>
+            <li><strong>1917:</strong> Promulgación de la Constitución Política vigente.</li>
+            <li><strong>1982-1988:</strong> Inicio de reformas económicas de corte neoliberal.</li>
+            <li><strong>1986:</strong> México ingresa al GATT (hoy OMC), abriendo su comercio.</li>
+            <li><strong>1994:</strong> Entra en vigor el Tratado de Libre Comercio (TLCAN).</li>
+            <li><strong>2000:</strong> Fin de 71 años de gobierno de un solo partido.</li>
+            <li><strong>2020:</strong> Entra en vigor el Tratado entre México, Estados Unidos y Canadá (T-MEC).</li>
+        </ol>
+    </div>
+
+    <!-- Sección 3 -->
+    <h2 class="titulo-seccion" id="neoliberalismo">¿Qué es el Neoliberalismo?</h2>
+    <div class="contenido-seccion">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/World_map_blank_without_borders.svg/1200px-World_map_blank_without_borders.svg.png" alt="Contexto económico mundial">
+
+        <p>
+            El neoliberalismo es una doctrina económica y política que surgió en el siglo XX, basada en las ideas del libre mercado. Sus principios fundamentales son: la <strong>reducción de la intervención del Estado en la economía</strong>, la <strong>libre competencia</strong>, la <strong>apertura comercial</strong> con otros países, la <strong>privatización de empresas públicas</strong> y la reducción del gasto público.
+        </p>
+
+        <h3>Llegada a México</h3>
+        <p>
+            En México, este modelo comenzó a aplicarse a principios de la década de <strong>1980</strong>, tras una grave crisis económica, la devaluación del peso y una gran deuda externa. Los gobiernos argumentaron que era necesario para estabilizar la economía, controlar la inflación y fomentar la inversión extranjera.
+        </p>
+
+        <p>
+            Antes de esto, México tenía un modelo de economía mixta donde el Estado tenía un papel muy activo: poseía empresas estratégicas, protegía la producción nacional y controlaba muchas áreas económicas.
+        </p>
+
+        <button onclick="mostrarDatoCurioso()">Mostrar Dato Importante</button>
+        <p id="dato"></p>
+    </div>
+
+    <!-- Sección 4 -->
+    <h2 class="titulo-seccion" id="impacto">Impacto del Neoliberalismo en México</h2>
+    <div class="contenido-seccion">
+        <p>
+            La aplicación de estas políticas generó cambios profundos en la vida del país. A continuación, se detallan los principales aspectos:
+        </p>
+
+        <table>
+            <tr>
+                <th>Área</th>
+                <th>Cambios y Consecuencias</th>
+            </tr>
+            <tr>
+                <td><strong>Comercio Exterior</strong></td>
+                <td>Se eliminaron barreras arancelarias, permitiendo la entrada de productos extranjeros. Se integró a la economía global, especialmente con Estados Unidos. Esto aumentó las exportaciones, pero también la competencia para los pequeños productores.</td>
+            </tr>
+            <tr>
+                <td><strong>Empresas Públicas</strong></td>
+                <td>Se vendieron o concesionaron cientos de empresas que pertenecían al Estado: bancos, telefonía, ferrocarriles, aerolíneas, siderurgia y minas. Se argumentó que serían más eficientes, aunque también generó debates sobre precios y acceso.</td>
+            </tr>
+            <tr>
+                <td><strong>Economía y Crecimiento</strong></td>
+                <td>Se logró controlar la inflación que llegó a ser muy alta, pero el crecimiento económico fue más lento y menos estable que en décadas anteriores. Aumentó la inversión extranjera directa, especialmente en la industria maquiladora.</td>
+            </tr>
+            <tr>
+                <td><strong>Empleo y Salarios</strong></td>
+                <td>Se crearon nuevos empleos, pero muchos son temporales o con salarios bajos. El salario mínimo ha perdido poder adquisitivo con el paso de los años, dificultando cubrir la canasta básica familiar.</td>
+            </tr>
+            <tr>
+                <td><strong>Desigualdad y Pobreza</strong></td>
+                <td>Uno de los efectos más debatidos es el aumento de la brecha entre ricos y pobres. Aunque se han reducido algunos indicadores, la desigualdad económica sigue siendo uno de los grandes retos de México.</td>
+            </tr>
+            <tr>
+                <td><strong>Servicios Públicos</strong></td>
+                <td>Se redujo el gasto público en algunas áreas. La educación, la salud y la vivienda sufrieron cambios, y en muchos casos aumentó la participación privada en estos sectores.</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Sección 5 -->
+    <h2 class="titulo-seccion" id="datos">Datos Importantes y Curiosos</h2>
+    <div class="contenido-seccion">
+        <ul>
+            <li>🌎 México es el país con mayor número de sitios declarados Patrimonio de la Humanidad en América: <strong>35 sitios</strong>.</li>
+            <li>📈 Es la <strong>15ª economía más grande del mundo</strong> y la segunda más importante de América Latina.</li>
+            <li>💵 El Tratado de Libre Comercio de América del Norte (TLCAN) se transformó en el <strong>T-MEC</strong> en 2020, modernizando reglas y sectores.</li>
+            <li>🏛️ La Constitución de 1917 fue la primera en el mundo en incluir derechos sociales como el derecho a la educación y al trabajo.</li>
+            <li>⚖️ El modelo neoliberal en México ha sido muy debatido: algunos destacan la estabilidad económica, mientras otros señalan la falta de equidad.</li>
+            <li>🌽 México es el centro de origen y diversidad del maíz, cultivo fundamental para su historia y economía.</li>
+            <li>🏙️ La Ciudad de México es una de las zonas metropolitanas más pobladas e influyentes del continente.</li>
+        </ul>
+    </div>
+
+    <!-- Sección 6 -->
+    <h2 class="titulo-seccion" id="galeria">Galería de Lugares Representativos</h2>
+    <div class="contenido-seccion">
+        <div class="galeria">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Teotihuacan_Pyramid_of_the_Sun.jpg" alt="Pirámide del Sol en Teotihuacán">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Chichen_Itza_3.jpg" alt="Chichén Itzá, Yucatán">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Zocalo_CDMX.jpg" alt="Plaza del Zócalo, Ciudad de México">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Palacio_de_Bellas_Artes.jpg" alt="Palacio de Bellas Artes">
+        </div>
+    </div>
+
+    <!-- Conclusión -->
+    <h2 class="titulo-seccion">Conclusión</h2>
+    <div class="contenido-seccion">
+        <p>
+            Conocer la historia de México y los cambios económicos como el neoliberalismo nos ayuda a entender mejor la realidad actual. México es un país con una herencia cultural inmensa y una economía compleja. El modelo económico ha traído avances en comercio y estabilidad, pero también retos importantes como la reducción de la pobreza y la desigualdad.
+        </p>
+        <p>
+            Estudiar estos temas permite formar una opinión crítica y comprender que el desarrollo de un país requiere equilibrio entre el crecimiento económico, la justicia social y el bienestar de todos sus habitantes.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Proyecto Educativo: Historia y Economía de México © 2026</p>
+    <p>Para uso escolar y divulgación de conocimientos</p>
+</footer>
+
+<script>
+function mostrarDatoCurioso(){
+    const datos = [
+        "El primer paso hacia la apertura fue en 1986, cuando México entró al Acuerdo General sobre Aranceles Aduaneros y Comercio (GATT).",
+        "El TLCAN de 1994 eliminó casi todos los impuestos al comercio entre México, EE.UU. y Canadá.",
+        "En los años 80, la inflación llegó a superar el 100% anual; una meta del modelo era controlarla.",
+        "Empresas como Teléfonos de México, Aeroméxico y bancos fueron privatizadas durante este periodo.",
+        "El modelo neoliberal sigue siendo tema de debate: algunos ven oportunidades, otros deficiencias en el reparto de riqueza."
+    ];
+    const aleatorio = Math.floor(Math.random() * datos.length);
+    document.getElementById("dato").innerHTML = datos[aleatorio];
+}
+</script>
+
+</body>
+</html>
